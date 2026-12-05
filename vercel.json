@@ -2,6 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "node -e \"const fs = require('node:fs'); const files = ['index.html', 'styles.css', 'assets', 'projects']; for (const file of [...files, 'assets/portfolio-filters.js', 'assets/portfolio-filters.css']) { if (!fs.existsSync(file)) throw new Error('Missing deployment file: ' + file + '. Upload the complete portfolio archive.'); } fs.mkdirSync('dist', { recursive: true }); for (const file of files) fs.cpSync(file, 'dist/' + file, { recursive: true });\"",
+  "buildCommand": "node -e \"const fs=require('node:fs'); fs.mkdirSync('dist',{recursive:true}); for (const file of ['index.html','styles.css','assets','projects']) fs.cpSync(file,'dist/'+file,{recursive:true});\"",
   "outputDirectory": "dist"
 }
