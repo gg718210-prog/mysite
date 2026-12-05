@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "npm run typecheck && npm run build:js && npm run build:css",
+    "pack:vercel": "node scripts/pack-vercel.mjs",
     "typecheck": "tsc --noEmit",
     "build:js": "esbuild ./components/portfolio.tsx --bundle --minify --outfile=assets/portfolio-filters.js",
     "build:css": "tailwindcss -i components/tabs.css -o assets/portfolio-filters.css --minify"
