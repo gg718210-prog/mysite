@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Портфолио веб-разработчика helw3zz. Примеры сайтов для бизнеса и частных специалистов.">
+  <title>helw3zz — портфолио веб-разработчика</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/portfolio-filters.css">
+  <script src="assets/portfolio-filters.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-projects" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16M8 15h4"/></symbol>
+    <symbol id="icon-profile" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 19c1-3 3.5-4.5 7-4.5s6 1.5 7 4.5"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header glass-nav wrap">
+    <a class="brand" href="#top" aria-label="helw3zz — в начало"><img src="assets/mark.svg" width="26" height="26" alt=""><span class="nav-label">helw3zz</span></a>
+    <nav class="nav liquid-nav" aria-label="Основное меню">
+      <span id="liquid-nav-effect" class="liquid-nav-effect" aria-hidden="true"></span>
+      <a href="#projects"><svg class="icon" data-nav-fx="glow" aria-hidden="true"><use href="#icon-projects"/></svg><span class="nav-label">Работы</span></a>
+      <a href="#about"><svg class="icon" data-nav-fx="wave" aria-hidden="true"><use href="#icon-profile"/></svg><span class="nav-label">Обо мне</span></a>
+      <a href="https://t.me/helw3zz" target="_blank" rel="noopener"><span class="nav-label">Telegram</span><svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">Делаю сайты <span>для локального бизнеса</span></h1>
+          <p>Лендинги для частных специалистов, студий и сервисов. Посмотрите, как выглядят и работают готовые страницы.</p>
+          <div class="actions">
+            <a class="button button--primary" href="#projects">Смотреть работы <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></a>
+            <a class="button button--secondary" href="#contact">Обсудить сайт</a>
+          </div>
+          <p class="hero-note">Каждый проект можно открыть и пролистать целиком</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img class="planet-still" src="assets/planet-still.webp" alt="" width="900" height="780" decoding="async">
+          <div id="planet-scene"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="projects" aria-labelledby="projects-title">
+      <div class="projects-heading">
+        <h2 id="projects-title">Работы <span>вживую.</span></h2>
+        <p>Нажмите на карточку, чтобы открыть сайт в новой вкладке.</p>
+      </div>
+      <div id="project-filters"></div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <div class="project-grid">
+        <a class="project" id="project-vime" data-category="Маникюр" href="projects/vime/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/vime.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>VIME NAILS</h3><p>Графичный лендинг мастера Виктории Мешковой с галереей и прайсом.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" id="project-yalakova" data-category="Студия красоты" href="projects/yalakova/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/yalakova.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>ANTIKUDRI</h3><p>Студия Виктории Ялаковой. Окрашивание, уход за волосами и галерея работ.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" id="project-wash" data-category="Автомойка" href="projects/wash/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/wash.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Автомойка в Омске</h3><p>Страница автомойки на Лермонтова с фотографиями боксов и маршрутом.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/vera/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/vera.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Вера Комарова</h3><p>Сайт мастера маникюра с перламутровой палитрой и журнальной типографикой.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/irina/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/irina.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Ирина Нагайцева</h3><p>Лендинг маникюра и педикюра с алыми акцентами и крупными фотографиями.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/svetlana/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/svetlana.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Блеск ногтей</h3><p>Лендинг Светланы с ботанической палитрой, услугами и фотографиями кабинета.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/ekaterina/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/ekaterina.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Екатерина</h3><p>Страница мастера с тёплой палитрой, карточками услуг и фотографиями работ.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/evgenia/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/evgenia.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Маникюр_55</h3><p>Сайт Евгении с лиловым фотоколлажем, примерами работ и ориентирами у входа.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+        <a class="project" data-category="Маникюр" href="projects/koshevogo/index.html" target="_blank" rel="noopener">
+          <div class="project-preview"><span class="browser-bar" aria-hidden="true"></span><img src="assets/previews/koshevogo.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy"><h3>Кабинет № 11</h3><p>Сайт кабинета на Кошевого с акцентом на адрес, услуги и информацию о визите.</p><span class="project-action">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap section split-heading about" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">Обо мне</h2>
+        <p>Мне 17 лет, учусь в 11 классе. Делаю сайты для частных специалистов и небольших компаний.</p>
+      </div>
+      <div class="about-order">
+        <h3>Как заказать сайт</h3>
+        <p>Если вам понравился сайт из портфолио, могу адаптировать его под ваш бизнес: заменить фотографии и тексты, добавить ваши услуги и контакты. Если нужен другой формат, обсудим, какой сайт подойдёт вашей задаче.</p>
+        <p>Напишите, чем вы занимаетесь и что посетитель должен сделать на сайте: записаться, позвонить или найти адрес. Если есть фото, прайс или пример, который вам нравится, пришлите их. По задаче обсудим стоимость и сроки.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact" aria-labelledby="contact-title">
+      <div class="closing">
+        <img src="assets/mark.svg" width="46" height="46" alt="">
+        <h2 id="contact-title">Обсудим ваш сайт?</h2>
+        <div class="actions">
+          <a class="button button--primary" href="https://t.me/helw3zz" target="_blank" rel="noopener">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#icon-out"/></svg></a>
+          <a class="button button--secondary" href="#projects">К работам</a>
+        </div>
+        <p>@helw3zz</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© helw3zz · Портфолио веб-разработчика. Работы представлены для демонстрации.</p>
+  </footer>
+</body>
+</html>
